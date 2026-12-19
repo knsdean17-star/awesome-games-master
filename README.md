@@ -95,6 +95,9 @@ Icon|Meaning
 * [Character generator](https://tetra-cube.com/dnd/dnd-char-gen.html) - :game_die: :dragon: Generates random DnD 5e characters from the options in the sourcebooks with character art.
 * [Statblock builder](https://tetra-cube.com/dnd/dnd-statblock.html) - :dragon: A DnD custom monster stat block generator in the style of the source books.
 
+#### Generating adventures
+* [Realmforge](https://realmforge.cto.site/create) - :game_die: :dragon: Free 5.5e (2024 rules) one-shot generator: pick party level, party size and theme to get a three-encounter adventure with read-aloud text, stat blocks and a battle map.
+
 #### Misc generators
 * [Ancient quests](http://ancientquests.com/) - Short written descriptions for a number of things: worlds, rooms, paintings, factions, history, items, effects, etc.
 * [Constellation generator](https://www.darkestofnights.com/gen_cons.php) - Generates constellation with image and star names.
